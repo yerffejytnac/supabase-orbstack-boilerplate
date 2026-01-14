@@ -2,6 +2,8 @@
 
 This is the official Docker Compose setup for self-hosted Supabase. It provides a complete stack with all Supabase services running locally or on your infrastructure.
 
+References: https://github.com/orgs/supabase/discussions/34686
+
 ## Getting Started
 
 Follow the detailed setup guide in our documentation: [Self-Hosting with Docker](https://supabase.com/docs/guides/self-hosting/docker)
